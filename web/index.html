@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CRUD Data Produk</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>CRUD Data Produk</h1>
+    <p class="subtitle">Frontend terintegrasi dengan REST API Express.</p>
+
+    <form id="product-form">
+      <input type="hidden" id="product-id" />
+      <input id="name" placeholder="Nama produk" required />
+      <input id="price" type="number" min="0" placeholder="Harga" required />
+      <input id="stock" type="number" min="0" placeholder="Stok" required />
+      <button type="submit">Simpan</button>
+      <button type="button" id="cancel" class="secondary" hidden>Batal</button>
+    </form>
+
+    <div id="message"></div>
+    <div id="product-list"></div>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
